@@ -16,9 +16,3 @@ Mögliche Fragen:
 Was wollen wir wissen:
 * Welche Informationen sind verfügbar/sollen verfügbar sein? z. B. Krankheitsbild, Medikation
 * Welche Pflichten haben Angehörige?
-
-Personen die wir interviewen:
-
-Zuständiger  | Interviewte Person
-------------- | -------------
-Yaron | Spitex-Pfleger (Philipp Burghard)
