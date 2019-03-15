@@ -22,3 +22,8 @@ Personen die wir interviewen:
 Zuständiger  | Interviewte Person
 ------------- | -------------
 Yaron | Spitex-Pfleger
+Yaron | Angehörige von Personen mit psychischen Krankheiten
+Nadine | Psychologie-Studentin
+Lucien | Plegerin
+Michelle | Medizin-Studentin (Master)
+Michelle | SGAD-Anfrage
