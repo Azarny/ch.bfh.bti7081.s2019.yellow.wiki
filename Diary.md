@@ -1,11 +1,16 @@
 # Meetings
 
 ## 15.03.2019
-participants: Michelle, Yaron, Lucien, Nadine
+Teilnehmer: Michelle, Yaron, Lucien, Nadine
 
-subjects:
-* setup project repository
-* discussion for possible interview canditates
-* analysis what social anxiety disorders are
-* brainstorming for interview questions
+Themen:
+* Brainstorming, wen man interviewen könnte
+* Analyse "social anxiety disorders"
+* Brainstorming Interview Fragen
+* Abstimmung Wiki auf Deutsch oder Englisch -> Beschluss: Deutsch, mit einem Glossar für Fachbegriffe
 
+### Tasks
+
+|Name|Bis wann|Wer|Information|
+|---|---|---|---|
+|Setup Repository|20.03.2019|Nadine|Repository aufsetzen|
