@@ -1,17 +1,11 @@
 # Meetings
 
-## 15.3
-participants: all
+## 15.03.2019
+participants: Michelle, Yaron, Lucien, Nadine
 
 subjects:
-* setup project repoj
-* discussion for possible inverview canditates
+* setup project repository
+* discussion for possible interview canditates
 * analysis what social anxiety disorders are
 * brainstorming for interview questions
 
-
-| Date  | Theme  |Participants|
-|---|---|---|
-| 15.03.2019| Setup | Michelle, Yaron, Lucien, Nadine |
-| | | |
-| | | |
