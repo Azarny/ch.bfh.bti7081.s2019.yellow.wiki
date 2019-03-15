@@ -14,3 +14,4 @@ Themen:
 |Name|Bis wann|Wer|Information|
 |---|---|---|---|
 |Setup Repository|20.03.2019|Nadine|Repository aufsetzen|
+|Kontaktanfrage SGAD|20.03.2019|Michelle|Schweizer Gesellschaft für Angst & Depression anfragen für Interview|
