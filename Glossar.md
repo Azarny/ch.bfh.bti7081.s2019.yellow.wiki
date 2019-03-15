@@ -1,5 +1,4 @@
 
-Begriff  | Erklärung
-------------- | -------------
-Test  | test
-test  | test
+Begriff  | Englisch | Erklärung
+---| --- | --- 
+||
