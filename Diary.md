@@ -8,6 +8,7 @@ Themen:
 * Analyse "social anxiety disorders"
 * Brainstorming Interview Fragen -> siehe Seite "Interview"
 * Abstimmung Wiki auf Deutsch oder Englisch -> Beschluss: Deutsch, mit einem Glossar für Fachbegriffe
+* Datenschutz -> wird als Frage im Interview behandelt
 
 ### Tasks
 
