@@ -18,6 +18,7 @@ Was wollen wir wissen:
 * Welche Pflichten haben Angehörige?
 
 Personen die wir interviewen:
+
 Zuständiger  | Interviewte Person
 ------------- | -------------
 Yaron | Spitex-Pfleger (Philipp Burghard)
