@@ -2,6 +2,7 @@
 
 ## 15.3
 participants: all
+
 subjects:
 * setup project repoj
 * discussion for possible inverview canditates
