@@ -29,6 +29,9 @@ Mögliche Fragen an Fachperson:
 * Wie ist die Situation bei Minderjährigen oder entmündigten Personen? 
   * Spielen hier die Angehörigen eine andere Rolle? 
   * Gibt es hier mehr Austausch über den Gesundheitsstatus?
+* Wie kann man als Angehöriger betroffene Personen unterstützen?
+  * Insbesondere, wenn die betroffene Person (noch) nicht in Behandlung ist?
+* Was sollte man als Angehöriger vermeiden?
 
 ## Personen die wir interviewen:
 
