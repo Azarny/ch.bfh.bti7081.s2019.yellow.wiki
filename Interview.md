@@ -43,3 +43,4 @@ Nadine | Psychologie-Studentin
 Lucien | Plegerin
 Michelle | Medizin-Studentin (Master)
 Michelle | SGAD-Anfrage
+Simon | Angehörige von Personen mit psychischen Krankheiten
