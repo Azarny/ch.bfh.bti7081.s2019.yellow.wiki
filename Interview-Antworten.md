@@ -41,3 +41,28 @@ _Wenn die betroffene Person (noch) nicht in Behandlung ist, können die Angehör
 
 ### Was sollte man als Angehöriger vermeiden?
 _Die Angehörigen sollten es vermeiden, die Betroffenen zu „schonen“, indem sie sie darin unterstützen, schwierigen Situationen auszuweichen (z.B. Betroffene zuhause so umsorgen, dass sie nicht mehr aus dem Haus gehen oder schwierige Situationen für Betroffene übernehmen) - dadurch ist den Betroffenen nich geholfen, denn die Beschwerden verschlechtern sich so immer weiter (Ausdehnung der Angstsymptome auf weniger schwierige Situationen)._
+
+# Interview mit Angehörigen
+### Welche Diagnose hat die angehörige Person erhalten?
+Die genaue Bezeichnung dieser Krankheit ist mir nicht bekannt. Die Person hat aber mehrere Ängste: Existenzängste, Angst zur Arbeit zu gehen und diese zu verlieren, Angst den Partner zu verlieren.
+Auslöser waren mehrere Operationen, welche zu langwierigen Therapien führten.
+Dadurch hat die Person viele soziale Kontakte verloren. Geht zum Beispiel nicht mehr Schwimmen oder anderen Freizeitaktivitäten nach.
+Die Person wurde bereits in eine Psychiatrische Klinik eingewiesen.
+### Was hat die Diagnose dieser Person in dir selber ausgelöst?
+Persönlich macht es einem natürlich traurig und ich möchte helfen.
+Ich achte mich viel mehr auf diese Person. Versuche ihr einige Dinge abzunehmen und sie zu unterstützen wo ich kann.
+### Pflegst du seither eine andere Beziehung mit dieser Person?
+Wir treffen uns öfter, fast täglich. Mindestens einmal pro Tag hören wir uns. Dies ist teilweise für mich auch belastend. 
+### Weisst du genauer über das Krankheitsbild Bescheid? Z.B. ob die Person Medikamente einnehmen muss?
+Ja, ich weiss dass die Person Medikamente einnehmen muss. Genaue Angaben dazu habe ich aber nicht. 
+### Welche Pflichten gegenüber deiner angehörigen Person hast du nun?
+Eigentlich keine. Möchte aber natürlich für sie da sein und versuche alternative Aktivitäten und positives Denken zu vermitteln.
+### Was brauchst du, damit du dich um deine(n) Angehörige(n) kümmern kannst?
+Ausdauer und auch positives Denken.
+Zudem suche ich nach Ausschreibungen für Infoanlässe bzw. Kurse mit der ich mit dieser Person teilnehmen kann. Teilweise sind dies Freizeitanlässe oder auch psychologische Kurse. Dabei nehme ich dann meist selber auch teil damit ich die Person unterstützen kann. 
+### Welche Informationen haben dir am Anfang der Krankheitsgeschichte gefehlt?
+Angaben zu Kontaktpersonen. Z.B. vom Arzt oder einem anderen Verwandten. Damit ich mich melden kann, wenn ich das Gefühl habe, dass sich der Zustand der Person verschlimmert hat.
+### Wie hast du dich über die Krankheit informiert? Was für Informationen hättest du dir gewünscht?
+Ich habe mehrere Fachbücher gelesen und habe mich teilweise im Internet informiert. Dies war aber eher schwierig, da die Krankheiten sehr unterschiedlich sind und ich keine Fachperson bin. Grundsätzlich weiss man ja nie so recht ob man richtig handelt. Ich habe auch schon mehrere ähnliche Fälle erlebt. 
+### Findet ein Informationsaustausch zwischen anderen Angehörigen oder gar zwischen Ihnen und dem zuständigen Arzt statt?
+Nein weder mit anderen Angehörigen noch mit dem Arzt. Ich werde aber mit dem Arzt Kontakt aufzunehmen, wenn sich der Zustand der Person wieder verschlechtert.
