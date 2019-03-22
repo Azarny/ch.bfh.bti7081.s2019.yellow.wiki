@@ -1,10 +1,5 @@
 # Meetings
 
-
-
-
-
-
 ## 15.03.2019
 Teilnehmer: Michelle, Yaron, Lucien, Nadine
 
@@ -49,7 +44,8 @@ Ideen:
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
 
 Themen:
-* Brainstorming, was man aus den bisher durchgeführten Interviews für Tools kreieren könnte
+* Personas bestimmen
+* 
 
 Ideen:
 * Forum
