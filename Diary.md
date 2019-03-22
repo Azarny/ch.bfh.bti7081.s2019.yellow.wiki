@@ -25,7 +25,7 @@ Ideen:
 |Name|Bis wann|Wer|Information|
 |---|---|---|---|
 |Interviews|27.03.2019|alle|Interviews führen|
-|Storyboards|24.03.2019|alle|mit je 2 Ideen 2 Storyboards pro Person zeichnen|
+|Storyboards|25.03.2019|alle|mit je 2 Ideen 2 Storyboards pro Person zeichnen|
 
 ## 20.03.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
