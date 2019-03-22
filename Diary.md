@@ -16,7 +16,7 @@ Ideen:
 * Forum, öffentlich: man kann als Patient Angehöriger hinzufügen, welcher dann einen Knopf "kontaktiere Arzt" sieht, ohne zu wissen wer der Arzt ist
 * Anonymer Chat wo Angehörige Fragen stellen können an Experten (Ärzte etc.)
 * Seminarkarte, Benachrichtungen für Veranstaltungen zum Thema
-* Portal für Eltern/Vormündedas Medikation zeigt und es möglich macht, mit dem Arzt den nächsten Termin abzumachen
+* Portal für Eltern/Vormünder, das Medikation zeigt und es möglich macht, mit dem Arzt den nächsten Termin abzumachen
 * Portal, über das Patienten ihre Angehörigen zu Terminen einladen können
 
 ### Tasks
