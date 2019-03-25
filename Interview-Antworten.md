@@ -44,25 +44,54 @@ _Die Angehörigen sollten es vermeiden, die Betroffenen zu „schonen“, indem 
 
 # Interview mit Angehörigen
 ### Welche Diagnose hat die angehörige Person erhalten?
-Die genaue Bezeichnung dieser Krankheit ist mir nicht bekannt. Die Person hat aber mehrere Ängste: Existenzängste, Angst zur Arbeit zu gehen und diese zu verlieren, Angst den Partner zu verlieren.
-Auslöser waren mehrere Operationen, welche zu langwierigen Therapien führten.
-Dadurch hat die Person viele soziale Kontakte verloren. Geht zum Beispiel nicht mehr Schwimmen oder anderen Freizeitaktivitäten nach.
-Die Person wurde bereits in eine Psychiatrische Klinik eingewiesen.
+_Die genaue Bezeichnung dieser Krankheit ist mir nicht bekannt. Die Person hat aber mehrere Ängste: Existenzängste, Angst zur Arbeit zu gehen und diese zu verlieren, Angst den Partner zu verlieren._
+_Auslöser waren mehrere Operationen, welche zu langwierigen Therapien führten._
+_Dadurch hat die Person viele soziale Kontakte verloren. Geht zum Beispiel nicht mehr Schwimmen oder anderen Freizeitaktivitäten nach._
+_Die Person wurde bereits in eine Psychiatrische Klinik eingewiesen._
 ### Was hat die Diagnose dieser Person in dir selber ausgelöst?
-Persönlich macht es einem natürlich traurig und ich möchte helfen.
-Ich achte mich viel mehr auf diese Person. Versuche ihr einige Dinge abzunehmen und sie zu unterstützen wo ich kann.
+_Persönlich macht es einem natürlich traurig und ich möchte helfen._
+_Ich achte mich viel mehr auf diese Person. Versuche ihr einige Dinge abzunehmen und sie zu unterstützen wo ich kann._
 ### Pflegst du seither eine andere Beziehung mit dieser Person?
-Wir treffen uns öfter, fast täglich. Mindestens einmal pro Tag hören wir uns. Dies ist teilweise für mich auch belastend. 
+_Wir treffen uns öfter, fast täglich. Mindestens einmal pro Tag hören wir uns. Dies ist teilweise für mich auch belastend._
 ### Weisst du genauer über das Krankheitsbild Bescheid? Z.B. ob die Person Medikamente einnehmen muss?
-Ja, ich weiss dass die Person Medikamente einnehmen muss. Genaue Angaben dazu habe ich aber nicht. 
+_Ja, ich weiss dass die Person Medikamente einnehmen muss. Genaue Angaben dazu habe ich aber nicht._
 ### Welche Pflichten gegenüber deiner angehörigen Person hast du nun?
-Eigentlich keine. Möchte aber natürlich für sie da sein und versuche alternative Aktivitäten und positives Denken zu vermitteln.
+_Eigentlich keine. Möchte aber natürlich für sie da sein und versuche alternative Aktivitäten und positives Denken zu vermitteln._
 ### Was brauchst du, damit du dich um deine(n) Angehörige(n) kümmern kannst?
 Ausdauer und auch positives Denken.
-Zudem suche ich nach Ausschreibungen für Infoanlässe bzw. Kurse mit der ich mit dieser Person teilnehmen kann. Teilweise sind dies Freizeitanlässe oder auch psychologische Kurse. Dabei nehme ich dann meist selber auch teil damit ich die Person unterstützen kann. 
+_Zudem suche ich nach Ausschreibungen für Infoanlässe bzw. Kurse mit der ich mit dieser Person teilnehmen kann. Teilweise sind dies Freizeitanlässe oder auch psychologische Kurse. Dabei nehme ich dann meist selber auch teil damit ich die Person unterstützen kann._
 ### Welche Informationen haben dir am Anfang der Krankheitsgeschichte gefehlt?
-Angaben zu Kontaktpersonen. Z.B. vom Arzt oder einem anderen Verwandten. Damit ich mich melden kann, wenn ich das Gefühl habe, dass sich der Zustand der Person verschlimmert hat.
+_Angaben zu Kontaktpersonen. Z.B. vom Arzt oder einem anderen Verwandten. Damit ich mich melden kann, wenn ich das Gefühl habe, dass sich der Zustand der Person verschlimmert hat._
 ### Wie hast du dich über die Krankheit informiert? Was für Informationen hättest du dir gewünscht?
-Ich habe mehrere Fachbücher gelesen und habe mich teilweise im Internet informiert. Dies war aber eher schwierig, da die Krankheiten sehr unterschiedlich sind und ich keine Fachperson bin. Grundsätzlich weiss man ja nie so recht ob man richtig handelt. Ich habe auch schon mehrere ähnliche Fälle erlebt. 
+_Ich habe mehrere Fachbücher gelesen und habe mich teilweise im Internet informiert. Dies war aber eher schwierig, da die Krankheiten sehr unterschiedlich sind und ich keine Fachperson bin. Grundsätzlich weiss man ja nie so recht ob man richtig handelt. Ich habe auch schon mehrere ähnliche Fälle erlebt._
 ### Findet ein Informationsaustausch zwischen anderen Angehörigen oder gar zwischen Ihnen und dem zuständigen Arzt statt?
-Nein weder mit anderen Angehörigen noch mit dem Arzt. Ich werde aber mit dem Arzt Kontakt aufzunehmen, wenn sich der Zustand der Person wieder verschlechtert.
+_Nein weder mit anderen Angehörigen noch mit dem Arzt. Ich werde aber mit dem Arzt Kontakt aufzunehmen, wenn sich der Zustand der Person wieder verschlechtert._
+
+# Interview mit direkten Angehörigen (Schwiegertochter)
+### Welche Pflichten gegenüber deiner angehörigen Person hast du?
+_Ich sehe es in erster Linie als moralische Pflicht mich für meinen Angehörigen zu engagieren. Ich habe hier kein rechtliches Mandat._
+_Was ich zurzeit mache:_
+* _Bankkonten verwalten, Bei den Haushaltaufgaben helfen._
+* _Regelmässige Einnahme von Medikamenten, auch nicht zu viel damit er sich nicht damit umbringt._
+* _Ich muss mich darum kümmern das er weiterhin psychiatrische Betreuung erhält. (Hier geht es vor allem darum, dass wir zurzeit einen Wechsel in der Therapie haben, was dies schwierig macht.)_
+
+### Was brauchst du, damit du dich um deine(n) Angehörige(n) kümmern kannst?
+* _Klare Aussagen von äztlichem Hilfspersonal. (Wie finden die Termine statt, wer nimmt daran teil.)_
+* _Bessere Feedbackmöglichkeiten gegenüber den administrativen Vorgängen im Rahmen der äztlichen Betreuung._
+
+### Welche Informationen haben dir am Anfang der Krankheitsgeschichte gefehlt?
+_Ich habe Informationen zur Krankheit vom Arzt selber erhalten._
+_Online-Informationen haben mir nicht geholfen, da es sich um mehrere Krankheiten handelt und ich Informationen zum individuellen Fall brauche._
+_Psychologische Berichte sind schwierig zum Lesen und mässig hlfreich._
+
+### Gibt es im täglichen Leben Kontaktmöglichkeiten die dir fehlen?
+_Nein, es gibt im allgemeinen genug Kontakt._
+_Wichtig ist vor allem das ich weiss, wann ich mit der Zuständigen Person Kontakt haben kann._
+
+### Finden heute Medienbrüche statt, die man umgehen könnte?
+_Nein, nicht grossartig. Manchmal wissen Mitarbeiter des Arztes nicht über die Situation Bescheid, dass ich die Termine organisiere, doch weiss ich nicht ob dies durch andere Medien verbessert würde._
+	
+### Findet ein Datenaustausch zwischen Arzt und Angehörigen statt?
+_Zurzeit habe ich in alles Einblick und verwalte das meiste für meinen Angehörigen._
+_Dies läuft auf freiwilliger Basis. Es geht im Moment vor allem darum den derzeitigen Ausbruch zu überwinden._
+_Vollmachten habe ich z.B. auf Konten um meinen Verwandten gut unterstützen zu können, genauso wie ich auch Einblick in den psychiatrischen Bericht erhalten habe._
