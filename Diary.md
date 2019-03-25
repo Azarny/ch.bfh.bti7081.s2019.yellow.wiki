@@ -1,5 +1,32 @@
 # Meetings
 
+## 25.03.2019
+Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
+
+Themen:
+* Storyboards besprechen
+* weiteres Vorgehen und Zeitplan
+
+Ideen:
+* Forum (Michelle)
+* Infowebseite (Wiki, Lexikon, FaQ)  (Michelle)
+* Frageforum, wo Patienten, die etwas weiter in ihrer Therapie fortgeschritten sind, Fragen von Angehörigen beantworten (Simon)
+* Online-Blogs von Angehöriger betroffener Personen (Simon)
+* Nachrichtenapp, wo Angehöriger mit Arzt kommunizieren kann (Beobachtungen mitteilen kann). Login erhält der Angehörige vom Patienten (Nadine)
+* Forum, öffentlich: man kann als Patient Angehöriger hinzufügen, welcher dann einen Knopf "kontaktiere Arzt" sieht, ohne zu wissen wer der Arzt ist (Nadine)
+* Anonymer Chat wo Angehörige Fragen stellen können an Experten (Ärzte etc.) (Yaron)
+* Seminarkarte, Benachrichtungen für Veranstaltungen zum Thema (Yaron)
+* Portal für Eltern/Vormünder, das Medikation zeigt und es möglich macht, mit dem Arzt den nächsten Termin abzumachen (Lucien)
+* Portal, über das Patienten ihre Angehörigen zu Terminen einladen können (Lucien)
+
+### Tasks
+
+|Name|Bis wann|Wer|Information|
+|---|---|---|---|
+|Interviews|27.03.2019|alle|Interviews führen|
+|Storyboards|27.03.2019|alle|Storyboards gemäss Erkenntnissen anpassen/ergänzen/korrigieren|
+|Prototyp-Ideen|27.03.2019|alle|Prototyp-Ideen kombinieren|
+
 ## 22.03.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
 
