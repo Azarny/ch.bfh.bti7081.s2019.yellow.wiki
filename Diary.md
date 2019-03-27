@@ -1,4 +1,24 @@
 # Meetings
+## 27.03.2019
+Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
+
+Themen:
+* Storyboard-Ergänzungen besprechen
+* Prototypen erstellen und besprechen
+* Dokument zusammenstellen
+* Präsentation erstellen
+
+Beschlüsse:
+Die Features für die Realisierung wurden gewählt:
+* Forum für Fragen
+* Wiki zur Krankheit
+* Seminarseite
+
+### Tasks
+
+|Name|Bis wann|Wer|Information|
+|---|---|---|---|
+|Präsentation|29.03.2019|alle|Präsentation fertigstellen und am Freitag halten|
 
 ## 25.03.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
