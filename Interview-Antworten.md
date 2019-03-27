@@ -95,3 +95,41 @@ _Nein, nicht grossartig. Manchmal wissen Mitarbeiter des Arztes nicht über die 
 _Zurzeit habe ich in alles Einblick und verwalte das meiste für meinen Angehörigen._
 _Dies läuft auf freiwilliger Basis. Es geht im Moment vor allem darum den derzeitigen Ausbruch zu überwinden._
 _Vollmachten habe ich z.B. auf Konten um meinen Verwandten gut unterstützen zu können, genauso wie ich auch Einblick in den psychiatrischen Bericht erhalten habe._
+
+# Interview mit Patientin "Trauma, Depression, Sozialdruck"
+## Habt ihr eure Angehörigen informiert? Wenn ja, wie?
+_Als ich die Diagnose erhalten habe, bin ich schon von zuhause ausgezogen. Ich habe meine Mutter informiert, aber das restliche Umfeld nicht._
+
+## Gab es dabei etwas, dass euch gefehlt hat?
+_Das Umfeld kannte die Diagnose nicht, es fehlte die Aufklärung. Es wäre z. B. gut, das in der Schule anzuschauen._
+
+## Welche Pflichten haben Angehörige?
+_Als Angehörige ist es wichtig, die/den Patient(in) zu aktzeptieren ("ich bin da"), Halt zu geben oder anders gesagt ihn/sie bedingungslos zu unterstützen._
+
+## Wie können Angehörige unterstützen? Ist das gewünscht?
+_Das Umfeld sollte auch Anzeichen ernst nehmen, sich informieren, nicht darüber urteilen oder auch helfen, die richtige Hilfe (z. B. den richtigen Therapeuten) zu finden._
+
+## Findet ein Datenaustausch zwischen Arzt und Angehörigen statt?
+_Man kann einer Schweigepflichtentbindung zustimmen, damit z. B. der Hausarzt informiert wird oder dass der/die Therapeut(in) der Familie anrufen kann, wenn er/sie das Gefühl hat, es sei etwas passiert (z. B. wenn der/die Patient(in) einen Termin verpasst)._
+
+## Was sollte man als Angehörige(r) vermeiden?
+_Man sollte Verständnis zeigen und keinen Druck aufbauen. Wenn sich z. B. Ablehnung oder unangenehme Situationen aufbauen, sollte man in sich gehen und den Grund suchen, wieso man sich so fühlt._
+
+# Interview mit Patientin "Depression"
+## Habt ihr eure Angehörigen informiert? Wenn ja, wie?
+_Als ich die Diagnose erhalten habe, habe ich es laut herausposaunt, alle haben die Krankheit akzeptiert. Später haben einige im Umfeld ähnliche Diagnosen erhalten und sind mit Fragen auf mich zugekommen._
+
+## Gab es dabei etwas, dass euch gefehlt hat?
+_Es ist schwierig, richtig zu informieren. Wichtige Punkte sind z. B. Erklärungsvideos, Wirkung der Krankheit ("was könnte passieren") oder auf was man achten muss._
+
+## Welche Pflichten haben Angehörige?
+_Angehörige haben keine Verpflichtungen._
+
+## Wie können Angehörige unterstützen? Ist das gewünscht?
+_Man soll Halt und eine Schulter zum Ausheulen bieten._
+
+## Findet ein Datenaustausch zwischen Arzt und Angehörigen statt?
+_In Notfällen werden die Angehörigen informiert._
+
+## Was sollte man als Angehörige(r) vermeiden?
+_Man sollte nicht versuchen, jemanden zu etwas zu überreden, etwas zu tun was er/sie nicht will und den Menschen Zeit lassen, die Diagnose zu realisieren und zu akzeptieren._
