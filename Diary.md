@@ -1,4 +1,22 @@
 # Meetings
+
+## 01.04.2019
+Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
+
+Themen:
+* Use Cases definieren
+
+Use Cases:
+* Wiki lesen
+* neuer Wiki Eintrag hinzufügen
+* Seminar anzeigen und suchen
+* Seminar hinzufügen (als Admin)
+* Frage im Forum stellen
+* Frage im Forum beantworten
+
+### Tasks:
+keine
+
 ## 27.03.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
 
@@ -15,6 +33,7 @@ Die Features für die Realisierung wurden gewählt:
 * Seminarseite
 
 ### Tasks
+keine
 
 |Name|Bis wann|Wer|Information|
 |---|---|---|---|
