@@ -1,4 +1,18 @@
 # Meetings
+## 03.04.2019
+Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
+
+Themen:
+* Use Case Diagramm ausarbeiten und zeichnen
+* Im Details auszuarbeitende Use Cases bestimmen
+* Aufteilen des Dokuments auf unterschiedliche Personen
+
+### Tasks:
+
+|Name|Bis wann|Wer|Information|
+|---|---|---|---|
+|Dokumentation|08.04.2019|alle|Dokumentation fertigstellen und am Montag als PDF abgeben|
+|Präsentation|08.04.2019|alle|Präsentation fertigstellen und am Montag halten|
 
 ## 01.04.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
@@ -33,7 +47,6 @@ Die Features für die Realisierung wurden gewählt:
 * Seminarseite
 
 ### Tasks
-keine
 
 |Name|Bis wann|Wer|Information|
 |---|---|---|---|
