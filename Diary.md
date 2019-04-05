@@ -1,4 +1,21 @@
 # Meetings
+
+## 05.04.2019
+Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
+
+Themen:
+* Funktionale und nicht funktionale Anforderungen definiert
+* Dokument überarbeitet
+
+### Tasks
+|Name|Bis wann|Wer|Information|
+|---|---|---|---|
+|System Models|8.4.19|Simon|System Models erstellen und in Dokument einfügen|
+|System Architecture|8.4.19|Lucien|System Architecture erstellen und in Dokument einfügen|
+|System Evolution|8.4.19|Yaron|System Evolution erstellen und in Dokument einfügen|
+|Einführung|8.4.19|Nadine|Einführung erstellen und in Dokument einfügen|
+|Tests|8.4.19|Michelle|Tests erstellen und in Dokument einfügen|
+
 ## 03.04.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
 
