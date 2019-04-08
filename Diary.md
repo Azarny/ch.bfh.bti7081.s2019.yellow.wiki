@@ -1,5 +1,13 @@
 # Meetings
 
+## 08.04.2019
+Teilnehmer: Yaron, Lucien, Michelle, Simon, Nadine
+
+Themen:
+* Dokument und Präsentation fertiggestellt
+* Präsentation halten
+* Rampup Task 3
+
 ## 05.04.2019
 Teilnehmer: Yaron, Lucien, Nadine, Simon, Michelle
 
